@@ -12,6 +12,10 @@
       https://nuget.bepinex.dev/v3/index.json
     </RestoreAdditionalProjectSources>
     <RootNamespace>Stellogistics</RootNamespace>
+    <!-- Keep local build paths out of the shipped DLL (public, pseudonymous repo). -->
+    <DebugType>embedded</DebugType>
+    <PathMap>$(MSBuildProjectDirectory)=.</PathMap>
+    <Deterministic>true</Deterministic>
   </PropertyGroup>
 
   <ItemGroup>
